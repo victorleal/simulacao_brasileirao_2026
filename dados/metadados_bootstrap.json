@@ -1,0 +1,9 @@
+{
+  "gerado_em": "2026-11-07T22:13:48",
+  "versoes": 300,
+  "simulacoes_por_versao": 10000,
+  "nivel": 0.95,
+  "semente": 7,
+  "n_simulacoes_estimativa_principal": 1000000,
+  "jogos_na_base_de_forca": 1479
+}

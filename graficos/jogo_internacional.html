@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vasco x Internacional</title>
+<style>
+:root {
+  color-scheme: light;
+  --page: #f9f9f7; --surface: #fcfcfb;
+  --ink: #0b0b0b; --ink-2: #52514e; --ink-3: #898781;
+  --grade: #e1e0d9; --eixo: #c3c2b7; --borda: rgba(11,11,11,0.10);
+  --c-time: #2a78d6; --c-adv: #eb6834; --c-empate: #c9c8c0; --hover: rgba(11,11,11,0.05);
+  --s1: #2a78d6; --s2: #eb6834; --s3: #1baf7a; --s4: #eda100; --faixa: rgba(11,11,11,0.06);
+}
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) {
+    color-scheme: dark;
+    --page: #0d0d0d; --surface: #1a1a19;
+    --ink: #f0efec; --ink-2: #c3c2b7; --ink-3: #898781;
+    --grade: #2c2c2a; --eixo: #383835; --borda: rgba(255,255,255,0.10);
+    --c-time: #3987e5; --c-adv: #d95926; --c-empate: #55544f; --hover: rgba(255,255,255,0.06);
+    --s1: #3987e5; --s2: #d95926; --s3: #199e70; --s4: #c98500; --faixa: rgba(255,255,255,0.07);
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --page: #0d0d0d; --surface: #1a1a19;
+  --ink: #f0efec; --ink-2: #c3c2b7; --ink-3: #898781;
+  --grade: #2c2c2a; --eixo: #383835; --borda: rgba(255,255,255,0.10);
+  --c-time: #3987e5; --c-adv: #d95926; --c-empate: #55544f; --hover: rgba(255,255,255,0.06);
+  --s1: #3987e5; --s2: #d95926; --s3: #199e70; --s4: #c98500; --faixa: rgba(255,255,255,0.07);
+}
+* { box-sizing: border-box; }
+body { margin: 0; padding: 24px 16px; background: var(--page); color: var(--ink);
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+.cartao { position: relative; max-width: 760px; margin: 0 auto; background: var(--surface);
+  border: 1px solid var(--borda); border-radius: 12px; padding: 20px 20px 16px; }
+h1 { font-size: 18px; font-weight: 600; margin: 0 0 2px; }
+h2 { font-size: 14px; font-weight: 600; margin: 22px 0 2px; }
+.sub { color: var(--ink-2); font-size: 14px; margin: 0 0 14px; }
+.nota-secao { color: var(--ink-2); font-size: 13px; margin: 0 0 8px; }
+.heroi { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; margin-bottom: 12px; }
+.heroi .numero { font-size: 56px; font-weight: 600; line-height: 1; }
+.heroi .legenda { color: var(--ink-2); font-size: 14px; max-width: 400px; }
+.heroi .legenda b { color: var(--ink); font-weight: 600; }
+.resultado { display: flex; gap: 2px; height: 14px; }
+.resultado div:first-child { border-radius: 7px 0 0 7px; } .resultado div:last-child { border-radius: 0 7px 7px 0; }
+.chaves { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 8px; font-size: 13px; color: var(--ink-2); }
+.chaves .item { display: flex; flex-direction: column; gap: 2px; }
+.chaves .valor-grande { font-size: 20px; font-weight: 600; color: var(--ink); }
+.chaves i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; }
+.c-time { background: var(--c-time); } .c-adv { background: var(--c-adv); } .c-empate { background: var(--c-empate); }
+svg { width: 100%; min-width: 560px; height: auto; display: block; }
+.rolagem { overflow-x: auto; }
+svg text { font-family: inherit; }
+svg .c-time { fill: var(--c-time); background: none; } svg .c-adv { fill: var(--c-adv); background: none; }
+svg .c-empate { fill: var(--c-empate); background: none; }
+.grade { stroke: var(--grade); stroke-width: 1; } .eixo { stroke: var(--eixo); stroke-width: 1; }
+.tick { fill: var(--ink-3); font-size: 12px; }
+.valor { fill: var(--ink); font-size: 12px; font-weight: 600; }
+.rot-placar { fill: var(--ink-2); font-size: 13px; font-weight: 600; }
+.hit { fill: transparent; }
+.alvo { outline: none; }
+.alvo:hover .hit, .alvo:focus-visible .hit { fill: var(--hover); }
+.alvo:focus-visible .hit { stroke: var(--ink); stroke-width: 1.5; }
+.alvo:hover .barra, .alvo:focus-visible .barra { filter: brightness(1.12); }
+.legenda-chaves { display: flex; gap: 18px; flex-wrap: wrap; font-size: 13px; color: var(--ink-2); margin: 6px 0 0; }
+.chave { display: inline-flex; align-items: center; gap: 6px; }
+.chave i { width: 10px; height: 10px; border-radius: 2px; display: inline-block; }
+#tip { position: absolute; pointer-events: none; opacity: 0; transition: opacity .08s; z-index: 5;
+  background: var(--surface); border: 1px solid var(--borda); border-radius: 8px; padding: 8px 10px;
+  box-shadow: 0 4px 14px rgba(0,0,0,.12); font-size: 13px; white-space: nowrap; }
+#tip .t { color: var(--ink-2); margin-bottom: 4px; }
+#tip .l { display: flex; align-items: center; gap: 8px; }
+#tip .l i { width: 12px; height: 3px; border-radius: 2px; display: inline-block; }
+#tip .l b { font-size: 15px; font-weight: 600; margin-left: auto; padding-left: 12px; }
+button { font: inherit; font-size: 13px; color: var(--ink-2); background: none; border: 1px solid var(--borda);
+  border-radius: 8px; padding: 6px 10px; cursor: pointer; margin-top: 14px; }
+button:hover { background: var(--hover); }
+table { border-collapse: collapse; width: 100%; font-size: 13px; margin-top: 10px; }
+th, td { text-align: left; padding: 5px 8px; border-bottom: 1px solid var(--grade); }
+th { color: var(--ink-2); font-weight: 600; }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+.nota { color: var(--ink-3); font-size: 12px; margin: 14px 0 0; }
+.rot-modelo { fill: var(--ink-2); font-size: 13px; font-weight: 600; }
+.faixa { fill: var(--faixa); }
+.ponto { stroke: var(--surface); stroke-width: 2; }
+.s1 { fill: var(--s1); background: var(--s1); } .s2 { fill: var(--s2); background: var(--s2); }
+.s3 { fill: var(--s3); background: var(--s3); } .s4 { fill: var(--s4); background: var(--s4); }
+.ficha { display: grid; grid-template-columns: max-content 1fr; gap: 6px 16px; font-size: 13px; margin: 8px 0 0;
+  padding: 12px 14px; background: var(--hover); border-radius: 8px; }
+.ficha dt { color: var(--ink-2); font-weight: 600; } .ficha dd { margin: 0; color: var(--ink); }
+.ficha ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 4px; }
+.ficha li { display: flex; gap: 8px; align-items: baseline; }
+.ficha li i { width: 10px; height: 10px; border-radius: 2px; flex: none; }
+.ficha li span { color: var(--ink-2); } .ficha li b { color: var(--ink); font-weight: 600; }
+@media (max-width: 560px) { .ficha { grid-template-columns: 1fr; } }
+[hidden] { display: none; }
+</style>
+</head>
+<body>
+<main class="cartao">
+  <h1>Vasco x Internacional</h1>
+  <p class="sub">19/11 às 19:30 (Brasília) · Internacional joga fora</p>
+  <div class="heroi"><div class="numero">28,9%</div><div class="legenda">de chance de <b>Internacional</b> vencer. Placar mais provável: <b>1 x 1</b> (12,2%). Gols esperados: Internacional 1,1, Vasco 1,5.<br>Chance de vitória entre os 4 modelos: <b>24,9% a 29,4%</b>.</div></div>
+  <div class="resultado" role="img" aria-label="Internacional vence 28,9%, empate 25,7%, Vasco vence 45,3%"><div class="c-time" style="flex: 0.2893"></div><div class="c-empate" style="flex: 0.2572"></div><div class="c-adv" style="flex: 0.4535"></div></div>
+  <div class="chaves"><div class="item"><span><i class="c-time"></i>Internacional vence</span><span class="valor-grande">28,9%</span></div><div class="item"><span><i class="c-empate"></i>Empate</span><span class="valor-grande">25,7%</span></div><div class="item"><span><i class="c-adv"></i>Vasco vence</span><span class="valor-grande">45,3%</span></div></div>
+
+  <h2>Quantos gols cada time faz</h2>
+  <p class="nota-secao">Probabilidade de cada time marcar 0, 1, 2… gols no jogo.</p>
+  <div class="rolagem"><svg viewBox="0 0 680 280" role="group" aria-label="Histograma de gols de cada time"><line class="eixo" x1="46" x2="668" y1="234.00" y2="234.00"/><text class="tick" x="38" y="238.00" text-anchor="end">0%</text><line class="grade" x1="46" x2="668" y1="210.44" y2="210.44"/><text class="tick" x="38" y="214.44" text-anchor="end">5%</text><line class="grade" x1="46" x2="668" y1="186.89" y2="186.89"/><text class="tick" x="38" y="190.89" text-anchor="end">10%</text><line class="grade" x1="46" x2="668" y1="163.33" y2="163.33"/><text class="tick" x="38" y="167.33" text-anchor="end">15%</text><line class="grade" x1="46" x2="668" y1="139.78" y2="139.78"/><text class="tick" x="38" y="143.78" text-anchor="end">20%</text><line class="grade" x1="46" x2="668" y1="116.22" y2="116.22"/><text class="tick" x="38" y="120.22" text-anchor="end">25%</text><line class="grade" x1="46" x2="668" y1="92.67" y2="92.67"/><text class="tick" x="38" y="96.67" text-anchor="end">30%</text><line class="grade" x1="46" x2="668" y1="69.11" y2="69.11"/><text class="tick" x="38" y="73.11" text-anchor="end">35%</text><line class="grade" x1="46" x2="668" y1="45.56" y2="45.56"/><text class="tick" x="38" y="49.56" text-anchor="end">40%</text><line class="grade" x1="46" x2="668" y1="22.00" y2="22.00"/><text class="tick" x="38" y="26.00" text-anchor="end">45%</text><g class="alvo" tabindex="0" role="img" aria-label="0 gols: Internacional 32,0%, Vasco 22,5%" data-titulo="0 gols" data-linhas="[[&quot;Internacional&quot;, &quot;32,0%&quot;, &quot;c-time&quot;], [&quot;Vasco&quot;, &quot;22,5%&quot;, &quot;c-adv&quot;]]"><rect class="hit" x="46.00" y="22" width="88.86" height="212"/><path class="barra c-time" d="M67.43,234.00 V87.15 Q67.43,83.15 71.43,83.15 H85.43 Q89.43,83.15 89.43,87.15 V234.00 Z"/><path class="barra c-adv" d="M91.43,234.00 V132.14 Q91.43,128.14 95.43,128.14 H109.43 Q113.43,128.14 113.43,132.14 V234.00 Z"/><text class="tick" x="90.43" y="251.00" text-anchor="middle">0</text></g><g class="alvo" tabindex="0" role="img" aria-label="1 gols: Internacional 36,5%, Vasco 33,5%" data-titulo="1 gol" data-linhas="[[&quot;Internacional&quot;, &quot;36,5%&quot;, &quot;c-time&quot;], [&quot;Vasco&quot;, &quot;33,5%&quot;, &quot;c-adv&quot;]]"><rect class="hit" x="134.86" y="22" width="88.86" height="212"/><path class="barra c-time" d="M156.29,234.00 V66.21 Q156.29,62.21 160.29,62.21 H174.29 Q178.29,62.21 178.29,66.21 V234.00 Z"/><text class="valor" x="173.29" y="56.21" text-anchor="end">36,5%</text><path class="barra c-adv" d="M180.29,234.00 V79.95 Q180.29,75.95 184.29,75.95 H198.29 Q202.29,75.95 202.29,79.95 V234.00 Z"/><text class="valor" x="185.29" y="69.95" text-anchor="start">33,5%</text><text class="tick" x="179.29" y="251.00" text-anchor="middle">1</text></g><g class="alvo" tabindex="0" role="img" aria-label="2 gols: Internacional 20,8%, Vasco 25,0%" data-titulo="2 gols" data-linhas="[[&quot;Internacional&quot;, &quot;20,8%&quot;, &quot;c-time&quot;], [&quot;Vasco&quot;, &quot;25,0%&quot;, &quot;c-adv&quot;]]"><rect class="hit" x="223.71" y="22" width="88.86" height="212"/><path class="barra c-time" d="M245.14,234.00 V140.18 Q245.14,136.18 249.14,136.18 H263.14 Q267.14,136.18 267.14,140.18 V234.00 Z"/><path class="barra c-adv" d="M269.14,234.00 V120.02 Q269.14,116.02 273.14,116.02 H287.14 Q291.14,116.02 291.14,120.02 V234.00 Z"/><text class="tick" x="268.14" y="251.00" text-anchor="middle">2</text></g><g class="alvo" tabindex="0" role="img" aria-label="3 gols: Internacional 7,9%, Vasco 12,5%" data-titulo="3 gols" data-linhas="[[&quot;Internacional&quot;, &quot;7,9%&quot;, &quot;c-time&quot;], [&quot;Vasco&quot;, &quot;12,5%&quot;, &quot;c-adv&quot;]]"><rect class="hit" x="312.57" y="22" width="88.86" height="212"/><path class="barra c-time" d="M334.00,234.00 V200.87 Q334.00,196.87 338.00,196.87 H352.00 Q356.00,196.87 356.00,200.87 V234.00 Z"/><path class="barra c-adv" d="M358.00,234.00 V179.29 Q358.00,175.29 362.00,175.29 H376.00 Q380.00,175.29 380.00,179.29 V234.00 Z"/><text class="tick" x="357.00" y="251.00" text-anchor="middle">3</text></g><g class="alvo" tabindex="0" role="img" aria-label="4 gols: Internacional 2,2%, Vasco 4,7%" data-titulo="4 gols" data-linhas="[[&quot;Internacional&quot;, &quot;2,2%&quot;, &quot;c-time&quot;], [&quot;Vasco&quot;, &quot;4,7%&quot;, &quot;c-adv&quot;]]"><rect class="hit" x="401.43" y="22" width="88.86" height="212"/><path class="barra c-time" d="M422.86,234.00 V227.43 Q422.86,223.43 426.86,223.43 H440.86 Q444.86,223.43 444.86,227.43 V234.00 Z"/><path class="barra c-adv" d="M446.86,234.00 V216.09 Q446.86,212.09 450.86,212.09 H464.86 Q468.86,212.09 468.86,216.09 V234.00 Z"/><text class="tick" x="445.86" y="251.00" text-anchor="middle">4</text></g><g class="alvo" tabindex="0" role="img" aria-label="5 gols: Internacional 0,5%, Vasco 1,4%" data-titulo="5 gols" data-linhas="[[&quot;Internacional&quot;, &quot;0,5%&quot;, &quot;c-time&quot;], [&quot;Vasco&quot;, &quot;1,4%&quot;, &quot;c-adv&quot;]]"><rect class="hit" x="490.29" y="22" width="88.86" height="212"/><path class="barra c-time" d="M511.71,234.00 V234.00 Q511.71,231.59 514.12,231.59 H531.31 Q533.71,231.59 533.71,234.00 V234.00 Z"/><path class="barra c-adv" d="M535.71,234.00 V231.46 Q535.71,227.46 539.71,227.46 H553.71 Q557.71,227.46 557.71,231.46 V234.00 Z"/><text class="tick" x="534.71" y="251.00" text-anchor="middle">5</text></g><g class="alvo" tabindex="0" role="img" aria-label="6+ gols: Internacional 0,1%, Vasco 0,4%" data-titulo="6+ gols" data-linhas="[[&quot;Internacional&quot;, &quot;0,1%&quot;, &quot;c-time&quot;], [&quot;Vasco&quot;, &quot;0,4%&quot;, &quot;c-adv&quot;]]"><rect class="hit" x="579.14" y="22" width="88.86" height="212"/><path class="barra c-time" d="M600.57,234.00 V234.00 Q600.57,233.46 601.11,233.46 H622.03 Q622.57,233.46 622.57,234.00 V234.00 Z"/><path class="barra c-adv" d="M624.57,234.00 V234.00 Q624.57,231.95 626.62,231.95 H644.52 Q646.57,231.95 646.57,234.00 V234.00 Z"/><text class="tick" x="623.57" y="251.00" text-anchor="middle">6+</text></g><text class="tick" x="357.00" y="270.00" text-anchor="middle">gols marcados no jogo</text></svg></div>
+  <div class="legenda-chaves">
+    <span class="chave"><i class="c-time"></i>Internacional</span>
+    <span class="chave"><i class="c-adv"></i>Vasco</span>
+  </div>
+
+  <h2>Placares mais prováveis</h2>
+  <p class="nota-secao">Os 8 placares mais prováveis (gols de Internacional x gols de Vasco); a cor mostra o resultado.</p>
+  <div class="rolagem"><svg viewBox="0 0 680 256" role="group" aria-label="Placares mais prováveis"><g class="alvo" tabindex="0" role="img" aria-label="1 a 1: 12,2% (Empate)" data-titulo="Internacional 1 x 1 Vasco" data-linhas="[[&quot;Empate&quot;, &quot;12,2%&quot;, &quot;c-empate&quot;]]"><rect class="hit" x="0" y="8" width="680" height="30"/><text class="rot-placar" x="54" y="27" text-anchor="end">1 x 1</text><path class="barra c-empate" d="M64,13 H606.00 Q610.00,13 610.00,17 V29 Q610.00,33 606.00,33 H64 Z"/><text class="valor" x="618.00" y="27">12,2%</text></g><g class="alvo" tabindex="0" role="img" aria-label="0 a 1: 10,7% (Vasco vence)" data-titulo="Internacional 0 x 1 Vasco" data-linhas="[[&quot;Vasco vence&quot;, &quot;10,7%&quot;, &quot;c-adv&quot;]]"><rect class="hit" x="0" y="38" width="680" height="30"/><text class="rot-placar" x="54" y="57" text-anchor="end">0 x 1</text><path class="barra c-adv" d="M64,43 H539.44 Q543.44,43 543.44,47 V59 Q543.44,63 539.44,63 H64 Z"/><text class="valor" x="551.44" y="57">10,7%</text></g><g class="alvo" tabindex="0" role="img" aria-label="1 a 2: 9,1% (Vasco vence)" data-titulo="Internacional 1 x 2 Vasco" data-linhas="[[&quot;Vasco vence&quot;, &quot;9,1%&quot;, &quot;c-adv&quot;]]"><rect class="hit" x="0" y="68" width="680" height="30"/><text class="rot-placar" x="54" y="87" text-anchor="end">1 x 2</text><path class="barra c-adv" d="M64,73 H467.58 Q471.58,73 471.58,77 V89 Q471.58,93 467.58,93 H64 Z"/><text class="valor" x="479.58" y="87">9,1%</text></g><g class="alvo" tabindex="0" role="img" aria-label="1 a 0: 8,2% (Internacional vence)" data-titulo="Internacional 1 x 0 Vasco" data-linhas="[[&quot;Internacional vence&quot;, &quot;8,2%&quot;, &quot;c-time&quot;]]"><rect class="hit" x="0" y="98" width="680" height="30"/><text class="rot-placar" x="54" y="117" text-anchor="end">1 x 0</text><path class="barra c-time" d="M64,103 H425.72 Q429.72,103 429.72,107 V119 Q429.72,123 425.72,123 H64 Z"/><text class="valor" x="437.72" y="117">8,2%</text></g><g class="alvo" tabindex="0" role="img" aria-label="0 a 2: 8,0% (Vasco vence)" data-titulo="Internacional 0 x 2 Vasco" data-linhas="[[&quot;Vasco vence&quot;, &quot;8,0%&quot;, &quot;c-adv&quot;]]"><rect class="hit" x="0" y="128" width="680" height="30"/><text class="rot-placar" x="54" y="147" text-anchor="end">0 x 2</text><path class="barra c-adv" d="M64,133 H417.89 Q421.89,133 421.89,137 V149 Q421.89,153 417.89,153 H64 Z"/><text class="valor" x="429.89" y="147">8,0%</text></g><g class="alvo" tabindex="0" role="img" aria-label="0 a 0: 7,2% (Empate)" data-titulo="Internacional 0 x 0 Vasco" data-linhas="[[&quot;Empate&quot;, &quot;7,2%&quot;, &quot;c-empate&quot;]]"><rect class="hit" x="0" y="158" width="680" height="30"/><text class="rot-placar" x="54" y="177" text-anchor="end">0 x 0</text><path class="barra c-empate" d="M64,163 H381.14 Q385.14,163 385.14,167 V179 Q385.14,183 381.14,183 H64 Z"/><text class="valor" x="393.14" y="177">7,2%</text></g><g class="alvo" tabindex="0" role="img" aria-label="2 a 1: 7,0% (Internacional vence)" data-titulo="Internacional 2 x 1 Vasco" data-linhas="[[&quot;Internacional vence&quot;, &quot;7,0%&quot;, &quot;c-time&quot;]]"><rect class="hit" x="0" y="188" width="680" height="30"/><text class="rot-placar" x="54" y="207" text-anchor="end">2 x 1</text><path class="barra c-time" d="M64,193 H370.90 Q374.90,193 374.90,197 V209 Q374.90,213 370.90,213 H64 Z"/><text class="valor" x="382.90" y="207">7,0%</text></g><g class="alvo" tabindex="0" role="img" aria-label="2 a 2: 5,2% (Empate)" data-titulo="Internacional 2 x 2 Vasco" data-linhas="[[&quot;Empate&quot;, &quot;5,2%&quot;, &quot;c-empate&quot;]]"><rect class="hit" x="0" y="218" width="680" height="30"/><text class="rot-placar" x="54" y="237" text-anchor="end">2 x 2</text><path class="barra c-empate" d="M64,223 H292.08 Q296.08,223 296.08,227 V239 Q296.08,243 292.08,243 H64 Z"/><text class="valor" x="304.08" y="237">5,2%</text></g></svg></div>
+
+  <h2>O que cada modelo diz</h2><p class="nota-secao">Os modelos usam informação diferente (gols dos jogos ou odds de fechamento); a faixa vai do menor ao maior valor.</p><div class="rolagem"><svg viewBox="0 0 680 198" role="group" aria-label="Probabilidades do jogo em cada modelo"><line class="eixo" x1="150.00" x2="150.00" y1="12" y2="162"/><text class="tick" x="150.00" y="179" text-anchor="middle">0%</text><line class="grade" x1="228.33" x2="228.33" y1="12" y2="162"/><text class="tick" x="228.33" y="179" text-anchor="middle">10%</text><line class="grade" x1="306.67" x2="306.67" y1="12" y2="162"/><text class="tick" x="306.67" y="179" text-anchor="middle">20%</text><line class="grade" x1="385.00" x2="385.00" y1="12" y2="162"/><text class="tick" x="385.00" y="179" text-anchor="middle">30%</text><line class="grade" x1="463.33" x2="463.33" y1="12" y2="162"/><text class="tick" x="463.33" y="179" text-anchor="middle">40%</text><line class="grade" x1="541.67" x2="541.67" y1="12" y2="162"/><text class="tick" x="541.67" y="179" text-anchor="middle">50%</text><line class="grade" x1="620.00" x2="620.00" y1="12" y2="162"/><text class="tick" x="620.00" y="179" text-anchor="middle">60%</text><text class="tick" x="385.00" y="194" text-anchor="middle">probabilidade</text><g class="alvo" tabindex="0" role="img" aria-label="Internacional vence: de 24,9% a 29,4% entre os modelos" data-titulo="Internacional vence" data-linhas="[[&quot;Modelo principal&quot;, &quot;28,9%&quot;, &quot;s1&quot;], [&quot;Mercado, 3 temporadas&quot;, &quot;29,4%&quot;, &quot;s2&quot;], [&quot;Mercado, só 2026&quot;, &quot;25,0%&quot;, &quot;s3&quot;], [&quot;Mercado, decaimento 120 d&quot;, &quot;24,9%&quot;, &quot;s4&quot;]]"><rect class="hit" x="0" y="12.00" width="680" height="50"/><text class="rot-modelo" x="4" y="41.00">Internacional vence</text><rect class="faixa" x="337.27" y="26.00" width="51.27" height="22" rx="11"/><circle class="ponto s1" cx="376.62" cy="37.00" r="6"/><circle class="ponto s2" cx="380.54" cy="37.00" r="6"/><circle class="ponto s3" cx="345.91" cy="37.00" r="6"/><circle class="ponto s4" cx="345.27" cy="37.00" r="6"/><text class="valor" x="398.54" y="41.00">25% a 29%</text></g><g class="alvo" tabindex="0" role="img" aria-label="Empate: de 25,7% a 28,9% entre os modelos" data-titulo="Empate" data-linhas="[[&quot;Modelo principal&quot;, &quot;25,7%&quot;, &quot;s1&quot;], [&quot;Mercado, 3 temporadas&quot;, &quot;28,9%&quot;, &quot;s2&quot;], [&quot;Mercado, só 2026&quot;, &quot;27,6%&quot;, &quot;s3&quot;], [&quot;Mercado, decaimento 120 d&quot;, &quot;27,1%&quot;, &quot;s4&quot;]]"><rect class="hit" x="0" y="62.00" width="680" height="50"/><text class="rot-modelo" x="4" y="91.00">Empate</text><rect class="faixa" x="343.49" y="76.00" width="40.62" height="22" rx="11"/><circle class="ponto s1" cx="351.49" cy="87.00" r="6"/><circle class="ponto s2" cx="376.11" cy="87.00" r="6"/><circle class="ponto s3" cx="366.43" cy="87.00" r="6"/><circle class="ponto s4" cx="362.46" cy="87.00" r="6"/><text class="valor" x="394.11" y="91.00">26% a 29%</text></g><g class="alvo" tabindex="0" role="img" aria-label="Vasco vence: de 41,7% a 47,9% entre os modelos" data-titulo="Vasco vence" data-linhas="[[&quot;Modelo principal&quot;, &quot;45,3%&quot;, &quot;s1&quot;], [&quot;Mercado, 3 temporadas&quot;, &quot;41,7%&quot;, &quot;s2&quot;], [&quot;Mercado, só 2026&quot;, &quot;47,4%&quot;, &quot;s3&quot;], [&quot;Mercado, decaimento 120 d&quot;, &quot;47,9%&quot;, &quot;s4&quot;]]"><rect class="hit" x="0" y="112.00" width="680" height="50"/><text class="rot-modelo" x="4" y="141.00">Vasco vence</text><rect class="faixa" x="468.69" y="126.00" width="64.92" height="22" rx="11"/><circle class="ponto s1" cx="505.23" cy="137.00" r="6"/><circle class="ponto s2" cx="476.69" cy="137.00" r="6"/><circle class="ponto s3" cx="520.99" cy="137.00" r="6"/><circle class="ponto s4" cx="525.61" cy="137.00" r="6"/><text class="valor" x="543.61" y="141.00">42% a 48%</text></g></svg></div><div class="legenda-chaves"><span class="chave"><i class="s1"></i>Modelo principal</span><span class="chave"><i class="s2"></i>Mercado, 3 temporadas</span><span class="chave"><i class="s3"></i>Mercado, só 2026</span><span class="chave"><i class="s4"></i>Mercado, decaimento 120 d</span></div>
+
+  <h2>Ficha da simulação</h2>
+  <dl class="ficha"><dt>Cálculo do jogo</dt><dd>distribuição de placares calculada diretamente (Poisson + Dixon-Coles); este jogo não usa simulação</dd><dt>Simulação do campeonato</dt><dd>1.000.000 simulações por modelo, 41 jogos simulados, semente 42</dd><dt>Dados</dt><dd>até 06/11/2026: 339 jogos realizados (temporada 2026)</dd><dt>Resultados do ESPN</dt><dd>o football-data ainda não tinha: Vitoria 0 x 3 Fluminense (06/11/2026)</dd><dt>ρ de Dixon-Coles</dt><dd>0,000</dd><dt>Gerado em</dt><dd>07/11/2026 às 22:11</dd><dt>Modelos comparados</dt><dd><ul class="modelos"><li><i class="s1"></i><span><b>Modelo principal</b>: força pelos gols (gols ÷ média da liga), 2026 + 3 temporadas anteriores (peso 0,5^k)</span></li><li><i class="s2"></i><span><b>Mercado, 3 temporadas</b>: força ajustada às odds de fechamento dos jogos já disputados, 2026 + 3 temporadas anteriores (peso 0,5^k)</span></li><li><i class="s3"></i><span><b>Mercado, só 2026</b>: força ajustada às odds de fechamento, só a temporada atual</span></li><li><i class="s4"></i><span><b>Mercado, decaimento 120 d</b>: força ajustada às odds de fechamento, peso pela idade do jogo (meia-vida de 120 dias)</span></li></ul></dd></dl>
+
+  <button id="alternar" type="button" aria-expanded="false" aria-controls="tabelas">Ver como tabela</button>
+  <div id="tabelas" hidden><table><thead><tr><th>Gols</th><th class="num">Internacional</th><th class="num">Vasco</th></tr></thead><tbody><tr><td>0</td><td class="num">32,0%</td><td class="num">22,5%</td></tr><tr><td>1</td><td class="num">36,5%</td><td class="num">33,5%</td></tr><tr><td>2</td><td class="num">20,8%</td><td class="num">25,0%</td></tr><tr><td>3</td><td class="num">7,9%</td><td class="num">12,5%</td></tr><tr><td>4</td><td class="num">2,2%</td><td class="num">4,7%</td></tr><tr><td>5</td><td class="num">0,5%</td><td class="num">1,4%</td></tr><tr><td>6+</td><td class="num">0,1%</td><td class="num">0,4%</td></tr></tbody></table><table><thead><tr><th>Placar (Internacional x Vasco)</th><th>Resultado</th><th class="num">Probabilidade</th></tr></thead><tbody><tr><td>1 x 1</td><td>Empate</td><td class="num">12,2%</td></tr><tr><td>0 x 1</td><td>Vitória de Vasco</td><td class="num">10,7%</td></tr><tr><td>1 x 2</td><td>Vitória de Vasco</td><td class="num">9,1%</td></tr><tr><td>1 x 0</td><td>Vitória de Internacional</td><td class="num">8,2%</td></tr><tr><td>0 x 2</td><td>Vitória de Vasco</td><td class="num">8,0%</td></tr><tr><td>0 x 0</td><td>Empate</td><td class="num">7,2%</td></tr><tr><td>2 x 1</td><td>Vitória de Internacional</td><td class="num">7,0%</td></tr><tr><td>2 x 2</td><td>Empate</td><td class="num">5,2%</td></tr></tbody></table></div>
+  <p class="nota">Modelo: Poisson com correção de Dixon-Coles; força dos times calculada com a temporada atual e as 3 anteriores (peso decrescente). Estimativa probabilística, não uma previsão; as probabilidades carregam a incerteza de a força dos times ser estimada com poucos jogos.</p>
+  <div id="tip" role="status"></div>
+</main>
+<script>
+const cartao = document.querySelector('.cartao');
+const tip = document.getElementById('tip');
+
+function mostrar(g, x, y) {
+  tip.replaceChildren();
+  const t = document.createElement('div'); t.className = 't'; t.textContent = g.dataset.titulo; tip.append(t);
+  for (const [nome, valor, cor] of JSON.parse(g.dataset.linhas)) {
+    const l = document.createElement('div'); l.className = 'l';
+    const chave = document.createElement('i'); chave.className = cor;
+    const n = document.createElement('span'); n.textContent = nome;
+    const v = document.createElement('b'); v.textContent = valor;
+    l.append(chave, n, v); tip.append(l);
+  }
+  const r = cartao.getBoundingClientRect();
+  const esq = Math.min(Math.max(x - r.left + 14, 0), r.width - tip.offsetWidth);
+  tip.style.left = esq + 'px';
+  tip.style.top = Math.max(y - r.top - tip.offsetHeight - 10, 0) + 'px';
+  tip.style.opacity = 1;
+}
+function esconder() { tip.style.opacity = 0; }
+
+document.querySelectorAll('.alvo').forEach(g => {
+  g.addEventListener('pointermove', e => mostrar(g, e.clientX, e.clientY));
+  g.addEventListener('pointerleave', esconder);
+  g.addEventListener('focus', () => { const b = g.getBoundingClientRect(); mostrar(g, b.left + b.width / 2, b.top + 30); });
+  g.addEventListener('blur', esconder);
+});
+
+const botao = document.getElementById('alternar'), tabelas = document.getElementById('tabelas');
+botao.addEventListener('click', () => {
+  tabelas.hidden = !tabelas.hidden;
+  botao.setAttribute('aria-expanded', String(!tabelas.hidden));
+  botao.textContent = tabelas.hidden ? 'Ver como tabela' : 'Esconder tabela';
+});
+</script>
+</body>
+</html>

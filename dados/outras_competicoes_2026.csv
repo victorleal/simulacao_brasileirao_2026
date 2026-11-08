@@ -1,0 +1,313 @@
+data_utc,competicao,fase,mandante,visitante,gols_mandante,gols_visitante,penaltis_mandante,penaltis_visitante,finalizado
+2026-01-10T19:00Z,estadual_paulista,league-phase,Santos,Novorizontino,2,1,,,True
+2026-01-10T21:30Z,estadual_mineiro,regular-season,Cruzeiro,Pouso Alegre,1,2,,,True
+2026-01-10T23:30Z,estadual_paulista,league-phase,Portuguesa,Palmeiras,0,1,,,True
+2026-01-11T00:00Z,estadual_gaucho,first-round,Avenida,Gremio,0,4,,,True
+2026-01-11T19:00Z,estadual_paulista,league-phase,Corinthians,Ponte Preta,3,0,,,True
+2026-01-11T21:00Z,estadual_carioca,taca-guanabara,Flamengo RJ,Portuguesa-RJ,1,1,,,True
+2026-01-11T21:00Z,estadual_mineiro,regular-season,Atletico-MG,Betim FC,1,1,,,True
+2026-01-11T21:00Z,estadual_gaucho,first-round,Internacional,Novo Hamburgo,2,1,,,True
+2026-01-11T21:15Z,estadual_paulista,league-phase,EC Noroeste,Bragantino,0,1,,,True
+2026-01-11T23:30Z,estadual_paulista,league-phase,Mirassol,Sao Paulo,3,0,,,True
+2026-01-14T22:00Z,estadual_carioca,taca-guanabara,Fluminense,Madureira,2,1,,,True
+2026-01-14T22:00Z,estadual_paulista,league-phase,Primavera SP,Mirassol,3,1,,,True
+2026-01-14T22:30Z,estadual_paulista,league-phase,Palmeiras,Santos,1,0,,,True
+2026-01-14T22:30Z,estadual_mineiro,regular-season,North EC,Atletico-MG,1,1,,,True
+2026-01-15T00:30Z,estadual_carioca,taca-guanabara,Bangu,Flamengo RJ,2,1,,,True
+2026-01-15T00:30Z,estadual_mineiro,regular-season,Tombense,Cruzeiro,1,2,,,True
+2026-01-15T00:30Z,estadual_gaucho,first-round,Gremio,São José-RS,0,1,,,True
+2026-01-15T22:00Z,estadual_carioca,taca-guanabara,Portuguesa-RJ,Botafogo RJ,0,2,,,True
+2026-01-15T22:00Z,estadual_gaucho,first-round,Monsoon,Internacional,0,4,,,True
+2026-01-15T22:30Z,estadual_paulista,league-phase,Bragantino,Corinthians,3,0,,,True
+2026-01-16T00:30Z,estadual_carioca,taca-guanabara,Vasco,Maricá,4,2,,,True
+2026-01-16T00:45Z,estadual_paulista,league-phase,Sao Paulo,São Bernardo,1,0,,,True
+2026-01-17T21:30Z,estadual_carioca,taca-guanabara,Boavista,Fluminense,1,0,,,True
+2026-01-17T21:30Z,estadual_mineiro,regular-season,Cruzeiro,Uberlândia,5,0,,,True
+2026-01-17T22:00Z,estadual_gaucho,first-round,Gremio,São Luiz-RS,5,0,,,True
+2026-01-17T23:30Z,estadual_paulista,league-phase,Palmeiras,Mirassol,1,0,,,True
+2026-01-18T00:30Z,estadual_carioca,taca-guanabara,Volta Redonda,Flamengo RJ,3,0,,,True
+2026-01-18T19:00Z,estadual_paulista,league-phase,Corinthians,Sao Paulo,1,1,,,True
+2026-01-18T21:00Z,estadual_carioca,taca-guanabara,Vasco,Nova Iguaçu,0,0,,,True
+2026-01-18T21:00Z,estadual_mineiro,regular-season,Atletico-MG,Tombense,0,0,,,True
+2026-01-18T21:00Z,estadual_gaucho,first-round,Ypiranga,Internacional,2,1,,,True
+2026-01-18T21:15Z,estadual_paulista,league-phase,Bragantino,Botafogo-SP,5,0,,,True
+2026-01-18T23:30Z,estadual_carioca,taca-guanabara,Sampaio Correa RJ,Botafogo RJ,2,1,,,True
+2026-01-18T23:30Z,estadual_paulista,league-phase,Guarani,Santos,1,1,,,True
+2026-01-20T23:00Z,estadual_paulista,league-phase,Novorizontino,Palmeiras,4,0,,,True
+2026-01-21T22:00Z,estadual_carioca,taca-guanabara,Botafogo RJ,Volta Redonda,1,0,,,True
+2026-01-21T22:00Z,estadual_gaucho,first-round,Internacional,Inter Santa Maria,2,0,,,True
+2026-01-21T22:30Z,estadual_paulista,league-phase,Sao Paulo,Portuguesa,2,3,,,True
+2026-01-21T23:00Z,estadual_paulista,league-phase,Mirassol,Bragantino,0,0,,,True
+2026-01-22T00:30Z,estadual_carioca,taca-guanabara,Flamengo RJ,Vasco,1,0,,,True
+2026-01-22T00:30Z,estadual_mineiro,regular-season,América Mineiro,Atletico-MG,1,1,,,True
+2026-01-22T00:30Z,estadual_gaucho,first-round,Guarany de Bagé,Gremio,0,2,,,True
+2026-01-22T21:30Z,estadual_mineiro,regular-season,Cruzeiro,Democrata GV,0,1,,,True
+2026-01-22T22:30Z,estadual_paulista,league-phase,Santos,Corinthians,1,1,,,True
+2026-01-23T00:30Z,estadual_carioca,taca-guanabara,Nova Iguaçu,Fluminense,2,3,,,True
+2026-01-24T18:00Z,estadual_paulista,league-phase,São Bernardo,Mirassol,0,4,,,True
+2026-01-24T21:30Z,estadual_paulista,league-phase,Palmeiras,Sao Paulo,3,1,,,True
+2026-01-25T00:00Z,estadual_carioca,taca-guanabara,Botafogo RJ,Bangu,2,0,,,True
+2026-01-25T19:00Z,estadual_paulista,league-phase,Santos,Bragantino,0,0,,,True
+2026-01-25T21:00Z,estadual_carioca,taca-guanabara,Fluminense,Flamengo RJ,2,1,,,True
+2026-01-25T21:00Z,estadual_mineiro,regular-season,Atletico-MG,Cruzeiro,2,1,,,True
+2026-01-25T23:00Z,estadual_gaucho,first-round,Internacional,Gremio,4,2,,,True
+2026-01-25T23:30Z,estadual_carioca,taca-guanabara,Boavista,Vasco,0,3,,,True
+2026-01-25T23:30Z,estadual_paulista,league-phase,AE Velo Clube,Corinthians,0,1,,,True
+2026-01-31T19:30Z,estadual_mineiro,regular-season,Pouso Alegre,Atletico-MG,1,3,,,True
+2026-01-31T19:30Z,estadual_gaucho,first-round,Caxias do Sul,Internacional,0,1,,,True
+2026-01-31T19:30Z,estadual_gaucho,first-round,Gremio,Juventude,1,1,,,True
+2026-01-31T23:30Z,estadual_paulista,league-phase,Sao Paulo,Santos,2,0,,,True
+2026-02-01T19:00Z,supercopa,2026-supercopa-rei,Flamengo RJ,Corinthians,0,2,,,True
+2026-02-01T21:15Z,estadual_paulista,league-phase,Bragantino,São Bernardo,1,1,,,True
+2026-02-01T23:00Z,estadual_mineiro,regular-season,Betim FC,Cruzeiro,0,1,,,True
+2026-02-01T23:30Z,estadual_carioca,taca-guanabara,Botafogo RJ,Fluminense,0,1,,,True
+2026-02-01T23:30Z,estadual_paulista,league-phase,Botafogo-SP,Palmeiras,1,0,,,True
+2026-02-02T18:00Z,estadual_paulista,league-phase,Mirassol,Novorizontino,1,1,,,True
+2026-02-02T23:00Z,estadual_carioca,taca-guanabara,Madureira,Vasco,0,0,,,True
+2026-02-05T23:30Z,estadual_paulista,league-phase,Corinthians,Capivariano,3,0,,,True
+2026-02-07T21:30Z,estadual_mineiro,regular-season,Atletico-MG,Athletic,1,1,,,True
+2026-02-07T21:30Z,estadual_gaucho,quarterfinals,Gremio,Novo Hamburgo,1,0,,,True
+2026-02-07T23:30Z,estadual_paulista,league-phase,Sao Paulo,Primavera SP,2,1,,,True
+2026-02-08T00:00Z,estadual_carioca,taca-guanabara,Flamengo RJ,Sampaio Correa RJ,7,1,,,True
+2026-02-08T19:00Z,estadual_paulista,league-phase,EC Noroeste,Santos,1,2,,,True
+2026-02-08T21:00Z,estadual_carioca,taca-guanabara,Vasco,Botafogo RJ,2,0,,,True
+2026-02-08T21:00Z,estadual_mineiro,regular-season,Cruzeiro,América Mineiro,2,0,,,True
+2026-02-08T21:00Z,estadual_gaucho,quarterfinals,Internacional,São Luiz-RS,3,1,,,True
+2026-02-08T21:30Z,estadual_paulista,league-phase,AE Velo Clube,Bragantino,1,1,,,True
+2026-02-08T21:30Z,estadual_paulista,league-phase,Capivariano,Mirassol,1,0,,,True
+2026-02-08T23:30Z,estadual_carioca,taca-guanabara,Fluminense,Maricá,1,0,,,True
+2026-02-08T23:30Z,estadual_paulista,league-phase,Corinthians,Palmeiras,0,1,,,True
+2026-02-14T22:00Z,estadual_mineiro,regular-season,Itabirito,Atletico-MG,2,7,,,True
+2026-02-14T22:00Z,estadual_mineiro,regular-season,URT,Cruzeiro,1,2,,,True
+2026-02-15T00:30Z,estadual_carioca,taca-guanabara---quarterfinals,Vasco,Volta Redonda,1,1,5,3,True
+2026-02-15T20:30Z,estadual_carioca,taca-guanabara---quarterfinals,Botafogo RJ,Flamengo RJ,1,2,,,True
+2026-02-15T20:30Z,estadual_gaucho,semifinals,Gremio,Juventude,1,1,,,True
+2026-02-15T23:30Z,estadual_paulista,league-phase,Mirassol,Portuguesa,1,2,,,True
+2026-02-15T23:30Z,estadual_paulista,league-phase,Palmeiras,Guarani,1,1,,,True
+2026-02-15T23:30Z,estadual_paulista,league-phase,Ponte Preta,Sao Paulo,1,2,,,True
+2026-02-15T23:30Z,estadual_paulista,league-phase,Bragantino,Novorizontino,3,0,,,True
+2026-02-15T23:30Z,estadual_paulista,league-phase,Santos,AE Velo Clube,6,0,,,True
+2026-02-15T23:30Z,estadual_paulista,league-phase,São Bernardo,Corinthians,0,1,,,True
+2026-02-15T23:30Z,estadual_gaucho,semifinals,Ypiranga,Internacional,0,3,,,True
+2026-02-16T21:00Z,estadual_carioca,taca-guanabara---quarterfinals,Fluminense,Bangu,3,1,,,True
+2026-02-18T22:00Z,libertadores,second-stage,O'Higgins,Bahia,1,0,,,True
+2026-02-19T00:30Z,libertadores,second-stage,Nacional Potosí,Botafogo RJ,1,0,,,True
+2026-02-20T00:30Z,recopa,2026-conmebol-recopa,Lanús,Flamengo RJ,1,0,,,True
+2026-02-21T21:30Z,estadual_paulista,quarterfinals,Bragantino,Sao Paulo,1,2,,,True
+2026-02-21T21:30Z,estadual_mineiro,playoffs---semifinals,Pouso Alegre,Cruzeiro,1,2,,,True
+2026-02-21T21:30Z,estadual_gaucho,semifinals,Internacional,Ypiranga,4,0,,,True
+2026-02-21T23:30Z,estadual_paulista,quarterfinals,Palmeiras,Capivariano,4,0,,,True
+2026-02-22T00:00Z,estadual_carioca,taca-rio---semifinals,Boavista,Botafogo RJ,0,2,,,True
+2026-02-22T19:00Z,estadual_paulista,quarterfinals,Novorizontino,Santos,2,1,,,True
+2026-02-22T21:00Z,estadual_carioca,taca-guanabara---semifinals,Vasco,Fluminense,0,1,,,True
+2026-02-22T21:00Z,estadual_mineiro,playoffs---semifinals,Atletico-MG,América Mineiro,1,1,,,True
+2026-02-22T21:00Z,estadual_gaucho,semifinals,Juventude,Gremio,1,1,1,4,True
+2026-02-22T23:30Z,estadual_carioca,taca-guanabara---semifinals,Flamengo RJ,Madureira,3,0,,,True
+2026-02-22T23:30Z,estadual_paulista,quarterfinals,Portuguesa,Corinthians,1,1,7,8,True
+2026-02-25T22:00Z,libertadores,second-stage,Bahia,O'Higgins,2,1,3,4,True
+2026-02-26T00:30Z,libertadores,second-stage,Botafogo RJ,Nacional Potosí,2,0,,,True
+2026-02-27T00:30Z,recopa,2026-conmebol-recopa,Flamengo RJ,Lanús,2,3,,,True
+2026-02-28T21:30Z,estadual_mineiro,playoffs---semifinals,Cruzeiro,Pouso Alegre,1,0,,,True
+2026-02-28T22:30Z,estadual_carioca,taca-rio---semifinals,Botafogo RJ,Boavista,0,0,,,True
+2026-02-28T23:30Z,estadual_paulista,semifinals,Novorizontino,Corinthians,1,0,,,True
+2026-03-01T21:00Z,estadual_carioca,taca-guanabara---semifinals,Fluminense,Vasco,1,1,,,True
+2026-03-01T21:00Z,estadual_mineiro,playoffs---semifinals,América Mineiro,Atletico-MG,0,0,2,4,True
+2026-03-01T21:00Z,estadual_gaucho,finals,Gremio,Internacional,3,0,,,True
+2026-03-01T23:30Z,estadual_paulista,semifinals,Palmeiras,Sao Paulo,2,1,,,True
+2026-03-03T00:00Z,estadual_carioca,taca-guanabara---semifinals,Madureira,Flamengo RJ,0,8,,,True
+2026-03-04T00:30Z,libertadores,third-stage,Barcelona SC,Botafogo RJ,1,1,,,True
+2026-03-04T23:00Z,estadual_paulista,finals,Palmeiras,Novorizontino,1,0,,,True
+2026-03-07T21:00Z,estadual_carioca,taca-rio---final,Botafogo RJ,Bangu,3,1,,,True
+2026-03-08T21:00Z,estadual_carioca,taca-guanabara---final,Fluminense,Flamengo RJ,0,0,4,5,True
+2026-03-08T21:00Z,estadual_mineiro,playoffs---final,Cruzeiro,Atletico-MG,1,0,,,True
+2026-03-08T21:00Z,estadual_gaucho,finals,Internacional,Gremio,1,1,,,True
+2026-03-08T23:30Z,estadual_paulista,finals,Novorizontino,Palmeiras,1,2,,,True
+2026-03-11T00:30Z,libertadores,third-stage,Botafogo RJ,Barcelona SC,0,1,,,True
+2026-04-07T22:00Z,libertadores,group-stage,Deportivo La Guaira,Fluminense,0,0,,,True
+2026-04-07T22:00Z,sudamericana,group-stage,Barracas Central,Vasco,0,0,,,True
+2026-04-08T00:00Z,libertadores,group-stage,Barcelona SC,Cruzeiro,0,1,,,True
+2026-04-08T00:30Z,sudamericana,group-stage,Boston River,Sao Paulo,0,1,,,True
+2026-04-08T22:00Z,libertadores,group-stage,Mirassol,Lanús,1,0,,,True
+2026-04-08T22:00Z,sudamericana,group-stage,Deportivo Cuenca,Santos,1,0,,,True
+2026-04-09T00:30Z,libertadores,group-stage,Atlético Junior,Palmeiras,1,1,,,True
+2026-04-09T00:30Z,libertadores,group-stage,Cusco FC,Flamengo RJ,0,2,,,True
+2026-04-09T00:30Z,sudamericana,group-stage,Montevideo City Torque,Gremio,1,0,,,True
+2026-04-09T02:00Z,sudamericana,group-stage,Academia Puerto Cabello,Atletico-MG,2,1,,,True
+2026-04-09T22:00Z,sudamericana,group-stage,Botafogo RJ,Caracas FC,1,1,,,True
+2026-04-10T00:00Z,libertadores,group-stage,Platense,Corinthians,0,2,,,True
+2026-04-10T00:30Z,sudamericana,group-stage,Carabobo,Bragantino,1,0,,,True
+2026-04-14T22:00Z,sudamericana,group-stage,Gremio,Deportivo Riestra,1,0,,,True
+2026-04-14T22:00Z,sudamericana,group-stage,Sao Paulo,O'Higgins,2,0,,,True
+2026-04-15T00:00Z,sudamericana,group-stage,Vasco,Audax Italiano,1,2,,,True
+2026-04-15T00:30Z,sudamericana,group-stage,Santos,Deportivo Recoleta,1,1,,,True
+2026-04-15T02:00Z,libertadores,group-stage,Liga de Quito,Mirassol,2,0,,,True
+2026-04-15T22:00Z,libertadores,group-stage,Cruzeiro,Universidad Católica,1,2,,,True
+2026-04-15T22:00Z,sudamericana,group-stage,Racing Club,Botafogo RJ,2,3,,,True
+2026-04-16T00:30Z,libertadores,group-stage,Corinthians,Independiente Santa Fe,2,0,,,True
+2026-04-16T00:30Z,libertadores,group-stage,Fluminense,Independiente Rivadavia,1,2,,,True
+2026-04-16T22:00Z,libertadores,group-stage,Palmeiras,Sporting Cristal,2,1,,,True
+2026-04-16T22:00Z,sudamericana,group-stage,Atletico-MG,Juventud,2,1,,,True
+2026-04-17T00:30Z,libertadores,group-stage,Flamengo RJ,Independiente Medellín,4,1,,,True
+2026-04-17T00:30Z,sudamericana,group-stage,Bragantino,Blooming,3,2,,,True
+2026-04-21T20:00Z,copa_do_brasil,fifth-round,Botafogo RJ,Chapecoense-SC,1,0,,,True
+2026-04-21T22:15Z,copa_do_brasil,fifth-round,Sao Paulo,Juventude,1,0,,,True
+2026-04-21T22:30Z,copa_do_brasil,fifth-round,Gremio,Confiança,2,0,,,True
+2026-04-22T00:30Z,copa_do_brasil,fifth-round,Barra FC,Corinthians,0,1,,,True
+2026-04-22T00:30Z,copa_do_brasil,fifth-round,Paysandu,Vasco,0,2,,,True
+2026-04-22T22:00Z,copa_do_brasil,fifth-round,Bahia,Remo,1,3,,,True
+2026-04-22T22:00Z,copa_do_brasil,fifth-round,Goiás,Cruzeiro,2,2,,,True
+2026-04-22T22:30Z,copa_do_brasil,fifth-round,Santos,Coritiba,0,0,,,True
+2026-04-22T23:30Z,copa_do_brasil,fifth-round,Athletic,Internacional,1,2,,,True
+2026-04-23T00:30Z,copa_do_brasil,fifth-round,Flamengo RJ,Vitoria,2,1,,,True
+2026-04-23T00:30Z,copa_do_brasil,fifth-round,Bragantino,Mirassol,1,1,,,True
+2026-04-23T22:00Z,copa_do_brasil,fifth-round,Atletico-MG,Ceará,2,1,,,True
+2026-04-23T22:30Z,copa_do_brasil,fifth-round,Palmeiras,Jacuipense,3,0,,,True
+2026-04-24T00:30Z,copa_do_brasil,fifth-round,Athletico-PR,Atlético Goianiense,0,0,,,True
+2026-04-24T00:30Z,copa_do_brasil,fifth-round,Operário PR,Fluminense,0,0,,,True
+2026-04-28T22:00Z,sudamericana,group-stage,Botafogo RJ,Independiente Petrolero,3,0,,,True
+2026-04-28T22:00Z,sudamericana,group-stage,San Lorenzo,Santos,1,1,,,True
+2026-04-29T00:30Z,libertadores,group-stage,Cruzeiro,Boca Juniors,1,0,,,True
+2026-04-29T00:30Z,sudamericana,group-stage,Millonarios,Sao Paulo,0,0,,,True
+2026-04-29T22:00Z,libertadores,group-stage,Mirassol,Always Ready,2,0,,,True
+2026-04-30T00:30Z,libertadores,group-stage,Cerro Porteño,Palmeiras,1,1,,,True
+2026-04-30T00:30Z,libertadores,group-stage,Estudiantes de La Plata,Flamengo RJ,1,1,,,True
+2026-04-30T00:30Z,sudamericana,group-stage,Cienciano del Cusco,Atletico-MG,1,0,,,True
+2026-04-30T00:30Z,sudamericana,group-stage,Palestino,Gremio,0,0,,,True
+2026-04-30T22:00Z,libertadores,group-stage,Bolívar,Fluminense,2,0,,,True
+2026-04-30T22:00Z,sudamericana,group-stage,Vasco,Club Olimpia,3,0,,,True
+2026-05-01T00:00Z,libertadores,group-stage,Corinthians,Peñarol,2,0,,,True
+2026-05-01T00:30Z,sudamericana,group-stage,Bragantino,River Plate,0,1,,,True
+2026-05-05T22:00Z,libertadores,group-stage,Sporting Cristal,Palmeiras,0,2,,,True
+2026-05-05T22:00Z,sudamericana,group-stage,Deportivo Riestra,Gremio,0,3,,,True
+2026-05-05T22:00Z,sudamericana,group-stage,Juventud,Atletico-MG,2,2,,,True
+2026-05-06T00:30Z,sudamericana,group-stage,Deportivo Recoleta,Santos,1,1,,,True
+2026-05-06T22:00Z,sudamericana,group-stage,Audax Italiano,Vasco,1,2,,,True
+2026-05-07T00:30Z,libertadores,group-stage,Independiente Rivadavia,Fluminense,1,1,,,True
+2026-05-07T00:30Z,libertadores,group-stage,Independiente Santa Fe,Corinthians,1,1,,,True
+2026-05-07T00:30Z,sudamericana,group-stage,Botafogo RJ,Racing Club,2,1,,,True
+2026-05-07T02:00Z,libertadores,group-stage,Universidad Católica,Cruzeiro,0,0,,,True
+2026-05-07T22:00Z,libertadores,group-stage,Mirassol,Liga de Quito,2,0,,,True
+2026-05-07T22:00Z,sudamericana,group-stage,O'Higgins,Sao Paulo,0,0,,,True
+2026-05-08T00:30Z,libertadores,group-stage,Independiente Medellín,Flamengo RJ,0,3,,,True
+2026-05-08T00:30Z,sudamericana,group-stage,Blooming,Bragantino,0,6,,,True
+2026-05-12T22:30Z,copa_do_brasil,fifth-round,Internacional,Athletic,3,2,,,True
+2026-05-13T00:30Z,copa_do_brasil,fifth-round,Cruzeiro,Goiás,1,0,,,True
+2026-05-13T00:30Z,copa_do_brasil,fifth-round,Fluminense,Operário PR,2,1,,,True
+2026-05-13T22:00Z,copa_do_brasil,fifth-round,Juventude,Sao Paulo,3,1,,,True
+2026-05-13T22:00Z,copa_do_brasil,fifth-round,Vasco,Paysandu,2,2,,,True
+2026-05-13T22:30Z,copa_do_brasil,fifth-round,Coritiba,Santos,0,2,,,True
+2026-05-13T23:30Z,copa_do_brasil,fifth-round,Mirassol,Bragantino,2,1,,,True
+2026-05-14T00:30Z,copa_do_brasil,fifth-round,Ceará,Atletico-MG,2,1,2,4,True
+2026-05-14T00:30Z,copa_do_brasil,fifth-round,Jacuipense,Palmeiras,1,4,,,True
+2026-05-14T00:30Z,copa_do_brasil,fifth-round,Remo,Bahia,2,1,,,True
+2026-05-14T21:00Z,copa_do_brasil,fifth-round,Chapecoense-SC,Botafogo RJ,2,0,,,True
+2026-05-14T22:00Z,copa_do_brasil,fifth-round,Atlético Goianiense,Athletico-PR,0,0,1,4,True
+2026-05-14T22:00Z,copa_do_brasil,fifth-round,Confiança,Gremio,0,3,,,True
+2026-05-14T22:30Z,copa_do_brasil,fifth-round,Corinthians,Barra FC,1,0,,,True
+2026-05-15T00:30Z,copa_do_brasil,fifth-round,Vitoria,Flamengo RJ,2,0,,,True
+2026-05-19T22:00Z,libertadores,group-stage,Fluminense,Bolívar,2,1,,,True
+2026-05-20T00:00Z,libertadores,group-stage,Always Ready,Mirassol,1,2,,,True
+2026-05-20T00:30Z,libertadores,group-stage,Boca Juniors,Cruzeiro,1,1,,,True
+2026-05-20T00:30Z,sudamericana,group-stage,Sao Paulo,Millonarios,1,1,,,True
+2026-05-20T22:00Z,sudamericana,group-stage,Club Olimpia,Vasco,3,1,,,True
+2026-05-20T22:00Z,sudamericana,group-stage,Santos,San Lorenzo,2,2,,,True
+2026-05-21T00:00Z,sudamericana,group-stage,Gremio,Palestino,2,0,,,True
+2026-05-21T00:00Z,sudamericana,group-stage,Independiente Petrolero,Botafogo RJ,0,3,,,True
+2026-05-21T00:30Z,libertadores,group-stage,Flamengo RJ,Estudiantes de La Plata,1,0,,,True
+2026-05-21T00:30Z,libertadores,group-stage,Palmeiras,Cerro Porteño,0,1,,,True
+2026-05-21T00:30Z,sudamericana,group-stage,River Plate,Bragantino,1,1,,,True
+2026-05-21T22:00Z,sudamericana,group-stage,Atletico-MG,Cienciano del Cusco,2,0,,,True
+2026-05-22T00:30Z,libertadores,group-stage,Peñarol,Corinthians,1,1,,,True
+2026-05-26T22:00Z,libertadores,group-stage,Lanús,Mirassol,1,0,,,True
+2026-05-26T22:00Z,sudamericana,group-stage,Gremio,Montevideo City Torque,2,2,,,True
+2026-05-26T22:00Z,sudamericana,group-stage,Sao Paulo,Boston River,2,0,,,True
+2026-05-27T00:30Z,libertadores,group-stage,Flamengo RJ,Cusco FC,3,0,,,True
+2026-05-27T00:30Z,sudamericana,group-stage,Santos,Deportivo Cuenca,3,0,,,True
+2026-05-27T22:00Z,sudamericana,group-stage,Atletico-MG,Academia Puerto Cabello,1,0,,,True
+2026-05-27T22:00Z,sudamericana,group-stage,Caracas FC,Botafogo RJ,1,3,,,True
+2026-05-27T22:00Z,sudamericana,group-stage,Vasco,Barracas Central,3,0,,,True
+2026-05-28T00:30Z,libertadores,group-stage,Corinthians,Platense,0,2,,,True
+2026-05-28T00:30Z,libertadores,group-stage,Fluminense,Deportivo La Guaira,3,1,,,True
+2026-05-28T00:30Z,sudamericana,group-stage,Bragantino,Carabobo,2,0,,,True
+2026-05-28T22:00Z,libertadores,group-stage,Palmeiras,Atlético Junior,4,1,,,True
+2026-05-29T00:30Z,libertadores,group-stage,Cruzeiro,Barcelona SC,4,0,,,True
+2026-07-22T00:30Z,sudamericana,knockout-round-playoffs,UCV FC,Santos,1,4,,,True
+2026-07-22T22:00Z,sudamericana,knockout-round-playoffs,Independiente Medellín,Vasco,2,2,,,True
+2026-07-23T00:30Z,sudamericana,knockout-round-playoffs,Sporting Cristal,Bragantino,0,0,,,True
+2026-07-23T22:00Z,sudamericana,knockout-round-playoffs,Bolívar,Gremio,3,2,,,True
+2026-07-29T00:30Z,sudamericana,knockout-round-playoffs,Santos,UCV FC,4,2,,,True
+2026-07-29T22:00Z,sudamericana,knockout-round-playoffs,Vasco,Independiente Medellín,1,0,,,True
+2026-07-30T00:30Z,sudamericana,knockout-round-playoffs,Bragantino,Sporting Cristal,1,0,,,True
+2026-07-30T22:00Z,sudamericana,knockout-round-playoffs,Gremio,Bolívar,0,1,,,True
+2026-08-01T20:30Z,copa_do_brasil,round-of-16,Vasco,Fluminense,0,0,,,True
+2026-08-01T22:30Z,copa_do_brasil,round-of-16,Atletico-MG,Juventude,0,0,,,True
+2026-08-02T00:00Z,copa_do_brasil,round-of-16,Santos,Remo,0,0,,,True
+2026-08-02T19:00Z,copa_do_brasil,round-of-16,Palmeiras,Fortaleza,3,0,,,True
+2026-08-02T21:00Z,copa_do_brasil,round-of-16,Mirassol,Gremio,1,1,,,True
+2026-08-02T21:30Z,copa_do_brasil,round-of-16,Chapecoense-SC,Cruzeiro,0,0,,,True
+2026-08-02T22:30Z,copa_do_brasil,round-of-16,Internacional,Corinthians,2,0,,,True
+2026-08-04T00:00Z,copa_do_brasil,round-of-16,Athletico-PR,Vitoria,2,0,,,True
+2026-08-04T22:30Z,copa_do_brasil,round-of-16,Juventude,Atletico-MG,0,1,,,True
+2026-08-05T00:30Z,copa_do_brasil,round-of-16,Remo,Santos,0,1,,,True
+2026-08-05T22:00Z,copa_do_brasil,round-of-16,Cruzeiro,Chapecoense-SC,2,0,,,True
+2026-08-05T22:30Z,copa_do_brasil,round-of-16,Gremio,Mirassol,1,0,,,True
+2026-08-06T00:30Z,copa_do_brasil,round-of-16,Fluminense,Vasco,1,3,,,True
+2026-08-06T00:30Z,copa_do_brasil,round-of-16,Fortaleza,Palmeiras,3,2,,,True
+2026-08-06T23:00Z,copa_do_brasil,round-of-16,Corinthians,Internacional,2,1,,,True
+2026-08-06T23:00Z,copa_do_brasil,round-of-16,Vitoria,Athletico-PR,4,0,,,True
+2026-08-11T22:00Z,libertadores,round-of-16,Fluminense,Independiente Rivadavia,0,0,,,True
+2026-08-12T00:30Z,sudamericana,round-of-16,Bolívar,Sao Paulo,1,1,,,True
+2026-08-12T22:00Z,libertadores,round-of-16,Palmeiras,Cerro Porteño,1,1,,,True
+2026-08-12T22:00Z,sudamericana,round-of-16,Bragantino,Atletico-MG,0,1,,,True
+2026-08-13T00:30Z,libertadores,round-of-16,Cruzeiro,Flamengo RJ,1,1,,,True
+2026-08-13T22:00Z,libertadores,round-of-16,Mirassol,Liga de Quito,1,1,,,True
+2026-08-13T22:00Z,sudamericana,round-of-16,Santos,Macará,2,1,,,True
+2026-08-13T22:00Z,sudamericana,round-of-16,Vasco,Club Olimpia,0,0,,,True
+2026-08-14T00:30Z,libertadores,round-of-16,Rosario Central,Corinthians,0,0,,,True
+2026-08-14T00:30Z,sudamericana,round-of-16,Cienciano del Cusco,Botafogo RJ,6,1,,,True
+2026-08-18T22:00Z,libertadores,round-of-16,Independiente Rivadavia,Fluminense,1,1,4,5,True
+2026-08-19T00:30Z,sudamericana,round-of-16,Sao Paulo,Bolívar,3,1,,,True
+2026-08-19T22:00Z,libertadores,round-of-16,Cerro Porteño,Palmeiras,0,1,,,True
+2026-08-19T22:00Z,sudamericana,round-of-16,Atletico-MG,Bragantino,2,2,,,True
+2026-08-20T00:30Z,libertadores,round-of-16,Flamengo RJ,Cruzeiro,2,1,,,True
+2026-08-20T22:00Z,libertadores,round-of-16,Liga de Quito,Mirassol,0,0,5,4,True
+2026-08-20T22:00Z,sudamericana,round-of-16,Club Olimpia,Vasco,1,4,,,True
+2026-08-20T22:00Z,sudamericana,round-of-16,Macará,Santos,0,0,,,True
+2026-08-21T00:30Z,libertadores,round-of-16,Corinthians,Rosario Central,1,0,,,True
+2026-08-21T00:30Z,sudamericana,round-of-16,Botafogo RJ,Cienciano del Cusco,1,0,,,True
+2026-08-26T00:00Z,copa_do_brasil,quarterfinals,Cruzeiro,Atletico-MG,1,1,,,True
+2026-08-27T00:30Z,copa_do_brasil,quarterfinals,Palmeiras,Santos,3,0,,,True
+2026-08-27T00:30Z,copa_do_brasil,quarterfinals,Vasco,Vitoria,1,0,,,True
+2026-08-27T23:00Z,copa_do_brasil,quarterfinals,Internacional,Gremio,0,0,,,True
+2026-09-02T00:00Z,copa_do_brasil,quarterfinals,Atletico-MG,Cruzeiro,2,1,,,True
+2026-09-03T00:30Z,copa_do_brasil,quarterfinals,Santos,Palmeiras,0,0,,,True
+2026-09-03T00:30Z,copa_do_brasil,quarterfinals,Vitoria,Vasco,0,2,,,True
+2026-09-03T23:00Z,copa_do_brasil,quarterfinals,Gremio,Internacional,3,1,,,True
+2026-09-08T22:00Z,libertadores,quarterfinals,Fluminense,Platense,2,0,,,True
+2026-09-08T22:00Z,sudamericana,quarterfinals,Independiente Santa Fe,Vasco,0,0,,,True
+2026-09-09T00:30Z,sudamericana,quarterfinals,Boca Juniors,Sao Paulo,1,0,,,True
+2026-09-09T22:00Z,libertadores,quarterfinals,Palmeiras,Liga de Quito,1,0,,,True
+2026-09-09T22:00Z,sudamericana,quarterfinals,Santos,Atletico-MG,2,0,,,True
+2026-09-10T00:30Z,libertadores,quarterfinals,Estudiantes de La Plata,Corinthians,1,1,,,True
+2026-09-11T00:30Z,libertadores,quarterfinals,Independiente del Valle,Flamengo RJ,0,2,,,True
+2026-09-15T22:00Z,libertadores,quarterfinals,Platense,Fluminense,2,1,,,True
+2026-09-15T22:00Z,sudamericana,quarterfinals,Vasco,Independiente Santa Fe,2,0,,,True
+2026-09-16T00:30Z,sudamericana,quarterfinals,Sao Paulo,Boca Juniors,1,1,,,True
+2026-09-16T22:00Z,libertadores,quarterfinals,Liga de Quito,Palmeiras,3,2,3,4,True
+2026-09-16T22:00Z,sudamericana,quarterfinals,Atletico-MG,Santos,4,2,3,1,True
+2026-09-17T00:30Z,libertadores,quarterfinals,Corinthians,Estudiantes de La Plata,0,1,,,True
+2026-09-18T00:30Z,libertadores,quarterfinals,Flamengo RJ,Independiente del Valle,1,1,,,True
+2026-10-14T00:30Z,sudamericana,semifinals,Boca Juniors,Vasco,0,1,,,True
+2026-10-14T22:00Z,sudamericana,semifinals,Atletico-MG,Montevideo City Torque,3,0,,,True
+2026-10-15T00:30Z,libertadores,semifinals,Fluminense,Palmeiras,1,2,,,True
+2026-10-16T00:30Z,libertadores,semifinals,Estudiantes de La Plata,Flamengo RJ,0,0,,,True
+2026-10-21T00:30Z,sudamericana,semifinals,Vasco,Boca Juniors,1,3,,,True
+2026-10-21T22:00Z,sudamericana,semifinals,Montevideo City Torque,Atletico-MG,2,0,,,True
+2026-10-22T00:30Z,libertadores,semifinals,Palmeiras,Fluminense,0,1,5,3,True
+2026-10-23T00:30Z,libertadores,semifinals,Flamengo RJ,Estudiantes de La Plata,0,0,2,3,True
+2026-11-01T19:00Z,copa_do_brasil,semifinals,Palmeiras,Vasco,1,0,,,True
+2026-11-01T21:30Z,copa_do_brasil,semifinals,Gremio,Atletico-MG,2,0,,,True
+2026-11-07T21:00Z,copa_do_brasil,semifinals,Atletico-MG,Gremio,,,,,False
+2026-11-08T20:00Z,copa_do_brasil,semifinals,Vasco,Palmeiras,,,,,False
+2026-11-21T22:30Z,sudamericana,final,Atletico-MG,Boca Juniors,,,,,False
+2026-11-28T20:00Z,libertadores,final,Palmeiras,Estudiantes de La Plata,,,,,False

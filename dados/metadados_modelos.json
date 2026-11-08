@@ -1,0 +1,42 @@
+{
+  "gerado_em": "2026-11-07T22:11:27",
+  "n_simulacoes": 1000000,
+  "semente": 42,
+  "tamanho_lote": 250000,
+  "dados_ate": "06/11/2026",
+  "jogos_realizados": 339,
+  "jogos_restantes": 41,
+  "rho": 0.0,
+  "temporada": 2026,
+  "jogos_complementados": [
+    {
+      "mandante": "Vitoria",
+      "visitante": "Fluminense",
+      "gols_mandante": 0,
+      "gols_visitante": 3,
+      "data": "06/11/2026"
+    }
+  ],
+  "modelos": [
+    {
+      "id": "atalho",
+      "nome": "Modelo principal",
+      "descricao": "força pelos gols (gols ÷ média da liga), 2026 + 3 temporadas anteriores (peso 0,5^k)"
+    },
+    {
+      "id": "mercado_3temp",
+      "nome": "Mercado, 3 temporadas",
+      "descricao": "força ajustada às odds de fechamento dos jogos já disputados, 2026 + 3 temporadas anteriores (peso 0,5^k)"
+    },
+    {
+      "id": "mercado_2026",
+      "nome": "Mercado, só 2026",
+      "descricao": "força ajustada às odds de fechamento, só a temporada atual"
+    },
+    {
+      "id": "mercado_idade",
+      "nome": "Mercado, decaimento 120 d",
+      "descricao": "força ajustada às odds de fechamento, peso pela idade do jogo (meia-vida de 120 dias)"
+    }
+  ]
+}

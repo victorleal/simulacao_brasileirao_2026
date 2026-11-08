@@ -1,0 +1,22 @@
+{
+  "gerado_em": "2026-11-07T22:11:04",
+  "n_simulacoes": 1000000,
+  "semente": 42,
+  "tamanho_lote": 250000,
+  "dados_ate": "06/11/2026",
+  "jogos_realizados": 339,
+  "jogos_restantes": 41,
+  "rho": 0.0,
+  "temporada": 2026,
+  "temporadas_anteriores": 3,
+  "peso_anterior": 0.5,
+  "jogos_complementados": [
+    {
+      "mandante": "Vitoria",
+      "visitante": "Fluminense",
+      "gols_mandante": 0,
+      "gols_visitante": 3,
+      "data": "06/11/2026"
+    }
+  ]
+}
