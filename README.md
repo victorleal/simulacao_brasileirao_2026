@@ -1,7 +1,7 @@
 # Simulação de Monte Carlo do Brasileirão 2026
 
 Estima a probabilidade de título, G4, G6 e rebaixamento simulando os jogos que faltam
-(41 jogos, resultados até 06/11/2026). Dados: [football-data.co.uk](https://www.football-data.co.uk/new/BRA.csv),
+(10 jogos, a última rodada; resultados até 29/11/2026). Dados: [football-data.co.uk](https://www.football-data.co.uk/new/BRA.csv),
 baixados automaticamente pelos scripts, **complementados com os jogos já encerrados no ESPN** que o football-data
 ainda não trouxe (`complemento_espn.py`; em 07/11/2026 faltava Vitória 0 x 3 Fluminense, de 06/11, e antes dessa
 correção o modelo simulava esse jogo como se não tivesse acontecido).
@@ -137,44 +137,45 @@ importam funções de `ajuste_mle_backtest.py`; `quantas_temporadas.py` importa 
 - N simulações do restante do campeonato (200 mil por padrão); desempate: pontos, vitórias, saldo, gols pró.
 - Z4 = probabilidade de terminar entre os 4 últimos (17º ao 20º) ao fim das 38 rodadas.
 
-## Resultados (1 milhão de simulações, modelo principal, dados corrigidos)
+## Resultados (200 mil simulações, dados até 29/11/2026, 10 jogos restantes)
 
-| | título | Z4 |
-|---|---|---|
-| Flamengo | 84,5% | 0% |
-| Palmeiras | 15,5% | 0% |
-| Grêmio | 0% | 55,2% |
-| Corinthians | 0% | 46,0% |
-| Vitória | 0% | 42,3% |
-| Internacional | 0% | 34,5% |
-| Mirassol | 0% | 13,0% |
-| Coritiba | 0% | 5,7% |
+| | título | G4 | Z4 |
+|---|---|---|---|
+| Flamengo | 100% | 100% | 0% |
+| Palmeiras, Cruzeiro, Fluminense | 0% | 100% | 0% |
+| Athletico-PR, Bahia | 0% | 0% (G6: 100%) | 0% |
+| Internacional | 0% | 0% | 84,3% |
+| Grêmio | 0% | 0% | 60,8% |
+| Botafogo | 0% | 0% | 36,4% |
+| Mirassol | 0% | 0% | 18,5% |
+| Corinthians | 0% | 0% | 0,0085% |
 
-Remo e Chapecoense: 100% de rebaixamento. Tabela completa na saída do script. Com o resultado de Vitória 0 x 3
-Fluminense incluído, o Z4 do Vitória subiu de 29,6% para cerca de 44% (e o do Grêmio caiu de 59,0% para cerca de
-56%, o do Corinthians de 48,4% para cerca de 45%, o do Internacional de 37,5% para cerca de 34%). Trocar o ρ de
-−0,10 por 0 mexeu no Z4 em no máximo 0,6 ponto percentual (Grêmio 56,1 → 55,6; Corinthians 45,1 → 44,7;
-Vitória 44,1 → 43,8; Internacional 33,9 → 33,9; Mirassol 12,4 → 12,7; Coritiba 5,9 → 6,5; Flamengo 85,5 → 85,2),
-sem trocar a ordem dos times. O encolhimento (10 jogos fictícios) mexeu no Z4 em no máximo 1,5 ponto
-(Grêmio 55,6 → 55,2; Corinthians 44,7 → 46,0; Vitória 43,8 → 42,3; Internacional 33,9 → 34,5; Mirassol 12,7 → 13,0;
-Coritiba 6,5 → 5,7; Flamengo 85,2 → 84,5): puxar Remo (defesa 1,30 → 1,23) e Chapecoense (defesa 1,59 → 1,46)
-para a média torna os adversários deles um pouco menos favorecidos.
+Remo e Chapecoense: 100% de rebaixamento (Remo tem 32 pontos e no máximo 35). Tabela completa na saída do script.
+
+**Corinthians (14º, 44 pontos e 11 vitórias, 1 jogo: Remo x Corinthians).** Está empatado em pontos com Vitória
+(12 vitórias, acima dele) e Mirassol (11 vitórias, abaixo pelo saldo). Não está matematicamente a salvo: uma busca
+exaustiva dos resultados dos 10 jogos confirma que o Z4 é possível, mas exige que Botafogo, Internacional e Mirassol
+o ultrapassem (Botafogo e Internacional vencendo, Mirassol empatando ou vencendo) e que o Corinthians perca do Remo
+por uma goleada (da ordem de 7 gols de diferença, com saldos de 1 gol nos outros jogos), para o saldo cair abaixo
+do do Internacional, que empataria com ele em pontos e em vitórias. Por isso o modelo dá ~0,01% e as tabelas
+mostram 0,0%.
 
 **Faixa entre os 4 modelos** (principal; mercado com 3 temporadas; mercado só 2026; mercado com decaimento de 120 d):
 
 | Z4 | principal | mercado 3 temp. | mercado 2026 | mercado decaim. |
 |---|---|---|---|---|
-| Grêmio | 55,2% | 60,0% | 63,8% | 63,9% |
-| Corinthians | 46,0% | 38,7% | 31,8% | 32,8% |
-| Vitória | 42,3% | 47,4% | 48,9% | 47,9% |
-| Internacional | 34,5% | 28,6% | 32,6% | 32,6% |
-| Mirassol | 13,0% | 15,4% | 13,4% | 13,3% |
-| Flamengo (título) | 84,5% | 88,1% | 90,3% | 90,2% |
+| Internacional | 84,3% | 80,2% | 81,6% | 81,9% |
+| Grêmio | 60,8% | 59,1% | 60,7% | 60,3% |
+| Botafogo | 36,4% | 40,8% | 40,7% | 40,5% |
+| Mirassol | 18,5% | 19,9% | 17,1% | 17,3% |
+
+Os resultados acima são os desta rodada; os números de Z4 citados nas seções de backtest e de ρ/encolhimento
+abaixo são de rodadas anteriores (quando faltavam mais jogos) e não foram refeitos.
 
 **Placares simulados por jogo.** `simulacao_final.py` grava em `dados/placares_simulados.csv` quantas vezes saiu cada
 placar em cada jogo que falta; `grafico_rodadas.py` transforma isso em uma página por rodada. O ESPN não informa o
-número da rodada: ele é inferido pela ordem dos jogos de cada time (rodadas 35 a 38 e um jogo atrasado,
-Chapecoense x Vasco).
+número da rodada: ele é inferido pela ordem dos jogos de cada time (hoje os 10 jogos que faltam formam
+uma única rodada, a 38).
 
 ## O que foi testado e não ajudou (backtest em 238 jogos, só com jogos anteriores a cada data)
 
@@ -301,7 +302,7 @@ Nas últimas 4 rodadas (280 jogos) as variantes de mercado **não** melhoram (�
 do ruído). Ou seja: ajustar forças constantes às odds fecha só ~25% da distância até o mercado; a vantagem do
 mercado vem de informação específica de cada jogo (escalação, lesões, motivação), que forças fixas por time não
 capturam. A fonte de agenda do ESPN não traz odds dos jogos futuros, então não dá para usar as odds reais dos
-41 jogos restantes. Efeito em 2026 (Z4, modelo principal → mercado 3 temporadas / só 2026 / decaimento; dados
+jogos restantes. Efeito em 2026 (Z4, modelo principal → mercado 3 temporadas / só 2026 / decaimento; dados
 corrigidos, ρ = 0, encolhimento no modelo principal): Grêmio 55,2 → 60,0 / 63,8 / 63,9; Corinthians 46,0 → 38,7 /
 31,8 / 32,8; Vitória 42,3 → 47,4 / 48,9 / 47,9; Internacional 34,5 → 28,6 / 32,6 / 32,6; Mirassol 13,0 → 15,4 /
 13,4 / 13,3; título do Flamengo 84,5 → 88,1 / 90,3 / 90,2. (Os backtests do mercado acima foram medidos com ρ = −0,10; não foram refeitos.) Em particular, as forças do mercado **não** tratam o Corinthians como em colapso

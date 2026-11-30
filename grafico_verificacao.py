@@ -9,7 +9,7 @@ Página de verificação do modelo: graficos/verificacao.html
      passadas), sem enxergar o próprio resultado. Nos jogos que faltam o placar oficial fica em branco e o
      placar mostrado é o do modelo atual.
   4. Como o modelo transforma gols esperados em placar, V/E/D e classificação final (Poisson, com números reais:
-     Grêmio x Bahia, uma simulação completa de exemplo e as probabilidades de posição de 1 milhão de simulações).
+     Grêmio x Mirassol, uma simulação completa de exemplo e as probabilidades de posição de 1 milhão de simulações).
 
 Pré-requisito: python simulacao_final.py (grava dados/forcas_times.csv, parametros_modelo.csv,
 distribuicao_posicoes.csv e metadados_modelo_principal.json).
@@ -45,7 +45,7 @@ ANTERIORES = [2023, 2024, 2025]
 PESO = 0.5
 TOP = 10
 MAX = m.MAX_GOLS
-EXEMPLO = ("Gremio", "Bahia")
+EXEMPLO = ("Gremio", "Mirassol")
 SEMENTE_EXEMPLO = 7
 JOGOS_FICTICIOS = 10    # encolhimento do modelo atual (simulacao_final.py)
 SEMENTE_SIM = 2026     # sorteios dos placares dos jogos já disputados (previsão feita antes de cada jogo)
@@ -192,7 +192,7 @@ def pmf(lam, k):
 
 
 def secao_poisson(forcas, par, sim_exemplo, times, base, restantes_rc, P_rest, n_sim, dist, df26):
-    """Explicação com números reais: Grêmio x Bahia, simulação de exemplo e distribuição de posições."""
+    """Explicação com números reais: Grêmio x Mirassol, simulação de exemplo e distribuição de posições."""
     casa, fora = EXEMPLO
     mc, mf, rho = par
     ac, dc = forcas.loc[casa, "ataque"], forcas.loc[casa, "defesa"]

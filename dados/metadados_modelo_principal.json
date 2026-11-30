@@ -1,22 +1,71 @@
 {
-  "gerado_em": "2026-11-07T22:11:04",
-  "n_simulacoes": 1000000,
+  "gerado_em": "2026-11-29T22:41:25",
+  "n_simulacoes": 200000,
   "semente": 42,
   "tamanho_lote": 250000,
-  "dados_ate": "06/11/2026",
-  "jogos_realizados": 339,
-  "jogos_restantes": 41,
+  "dados_ate": "29/11/2026",
+  "jogos_realizados": 370,
+  "jogos_restantes": 10,
   "rho": 0.0,
   "temporada": 2026,
   "temporadas_anteriores": 3,
   "peso_anterior": 0.5,
   "jogos_complementados": [
     {
-      "mandante": "Vitoria",
-      "visitante": "Fluminense",
+      "mandante": "Fluminense",
+      "visitante": "Cruzeiro",
       "gols_mandante": 0,
+      "gols_visitante": 1,
+      "data": "27/11/2026"
+    },
+    {
+      "mandante": "Botafogo RJ",
+      "visitante": "Bahia",
+      "gols_mandante": 1,
+      "gols_visitante": 2,
+      "data": "29/11/2026"
+    },
+    {
+      "mandante": "Coritiba",
+      "visitante": "Flamengo RJ",
+      "gols_mandante": 2,
+      "gols_visitante": 2,
+      "data": "29/11/2026"
+    },
+    {
+      "mandante": "Vitoria",
+      "visitante": "Santos",
+      "gols_mandante": 2,
       "gols_visitante": 3,
-      "data": "06/11/2026"
+      "data": "29/11/2026"
+    },
+    {
+      "mandante": "Corinthians",
+      "visitante": "Gremio",
+      "gols_mandante": 3,
+      "gols_visitante": 1,
+      "data": "29/11/2026"
+    },
+    {
+      "mandante": "Internacional",
+      "visitante": "Bragantino",
+      "gols_mandante": 1,
+      "gols_visitante": 0,
+      "data": "29/11/2026"
+    },
+    {
+      "mandante": "Mirassol",
+      "visitante": "Athletico-PR",
+      "gols_mandante": 3,
+      "gols_visitante": 0,
+      "data": "29/11/2026"
+    },
+    {
+      "mandante": "Atletico-MG",
+      "visitante": "Vasco",
+      "gols_mandante": 0,
+      "gols_visitante": 2,
+      "data": "29/11/2026"
     }
   ]
 }
